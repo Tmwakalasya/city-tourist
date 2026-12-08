@@ -99,7 +99,7 @@ struct AIRecommendationService {
             switch self {
             case .unavailable: return "AI Concierge can’t be reached right now. Check your connection and try again."
             case .invalidReply: return "The suggestions couldn’t be verified against these places. Please try again."
-            case .rateLimited: return "AI Concierge has reached today’s 15-search beta limit on this device. Try again tomorrow."
+            case .rateLimited: return "AI Concierge has reached today’s limit of 15 searches on this device. Try again tomorrow."
             case .rejected(let message): return message
             }
         }

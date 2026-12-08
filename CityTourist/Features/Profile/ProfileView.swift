@@ -171,16 +171,18 @@ struct ProfileView: View {
             toggleRow("Post-trip survey prompts", symbol: "checklist", isOn: $surveyPromptsEnabled)
             toggleRow("Open links in Chrome", symbol: "safari", isOn: $openLinksInChrome)
 
-            Text("Account").sectionTitleStyle().padding(.top, 24).padding(.bottom, 8)
-            if let session = auth.session {
-                Text(session.user.phone.map { $0.hasPrefix("+") ? $0 : "+" + $0 } ?? L10n.text("Signed in")).metaStyle()
-                Button("Sign out") { Task { await auth.signOut() } }
-                    .disabled(auth.busy)
-                    .padding(.top, 8)
-            } else if auth.isConfigured {
-                row("Sign in with phone", symbol: "phone") { signingIn = true }
-            } else {
-                Text("Phone sign-in is not configured yet.").captionStyle()
+            // Builds without sign-in (the App Store release) show no Account
+            // heading rather than a feature that isn't there.
+            if auth.session != nil || auth.isConfigured {
+                Text("Account").sectionTitleStyle().padding(.top, 24).padding(.bottom, 8)
+                if let session = auth.session {
+                    Text(session.user.phone.map { $0.hasPrefix("+") ? $0 : "+" + $0 } ?? L10n.text("Signed in")).metaStyle()
+                    Button("Sign out") { Task { await auth.signOut() } }
+                        .disabled(auth.busy)
+                        .padding(.top, 8)
+                } else {
+                    row("Sign in with phone", symbol: "phone") { signingIn = true }
+                }
             }
             Text("Trips and saved places stay on this device.").captionStyle().padding(.top, 8)
             if let error = auth.errorMessage { Text(error).captionStyle().foregroundStyle(Brand.rausch).padding(.top, 4) }
@@ -190,7 +192,7 @@ struct ProfileView: View {
     private var aboutSection: some View {
         VStack(alignment: .leading, spacing: 0) {
             Text("About").sectionTitleStyle().padding(.bottom, 8)
-            row("Beta survey", symbol: "checklist") { openLink(BetaSurvey.url()) }
+            row("Feedback survey", symbol: "checklist") { openLink(BetaSurvey.url()) }
             row("Privacy", symbol: "hand.raised") { openLink(Self.privacyURL) }
             if let feedbackURL, let address = Secrets.feedbackEmail {
                 row("Send feedback", symbol: "bubble.left") {
@@ -206,7 +208,7 @@ struct ProfileView: View {
                 }
             }
             VStack(alignment: .leading, spacing: 6) {
-                Text("City Tourist \(Self.version) · Beta").captionStyle()
+                Text(verbatim: "City Tourist \(Self.version)").captionStyle()
                 Text("Places and opening hours from Google. Short videos from YouTube. Events from Ticketmaster and Eventbrite. Weather from Open-Meteo. Travel times and directions from Apple Maps. AI suggestions and trip plans from Claude, by Anthropic.")
                     .captionStyle()
             }
@@ -242,7 +244,7 @@ struct ProfileView: View {
         components.scheme = "mailto"
         components.path = address
         components.queryItems = [
-            URLQueryItem(name: "subject", value: "City Tourist beta feedback"),
+            URLQueryItem(name: "subject", value: "City Tourist feedback"),
             URLQueryItem(name: "body", value: "\n\n\nCity Tourist \(Self.version), iOS \(UIDevice.current.systemVersion)")
         ]
         return components.url

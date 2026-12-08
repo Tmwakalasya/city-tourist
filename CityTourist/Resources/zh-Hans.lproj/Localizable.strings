@@ -57,7 +57,6 @@
 "At %@" = "%@";
 "Back" = "返回";
 "Balanced" = "适中";
-"Beta survey" = "测试版问卷";
 "Booked" = "已预订";
 "Booking reference, who's meeting you…" = "预订编号、和谁碰面…";
 "Browse places" = "浏览地点";
@@ -75,7 +74,6 @@
 "Choose for me" = "帮我选";
 "Choose where the route starts" = "选择路线的起点";
 "City Tourist" = "City Tourist";
-"City Tourist %@ · Beta" = "City Tourist %@ · 测试版";
 "City hopper" = "城市探索者";
 "Clear" = "清除";
 "Clear all" = "全部清除";
@@ -428,7 +426,7 @@
 "Your starting location" = "你的出发地";
 "Your times stay put and stops swap between them. One only moves later when you couldn't get there sooner." = "时间保持不变，各站在其间互换。只有赶不到时，某一站才会延后。";
 "Your travel style" = "你的旅行风格";
-"Your trip has ended. Tell us what worked and what broke. It takes about two minutes." = "你的行程结束了。告诉我们哪些好用、哪些出了问题。大约需要两分钟。";
+"Your trip has ended. Tell us what worked and what didn’t. It takes about two minutes." = "你的行程结束了。告诉我们哪些好用、哪些不好用。大约需要两分钟。";
 "Your trips couldn’t be opened" = "无法打开你的行程";
 "after dark" = "天黑后";
 "before sunrise" = "日出前";
@@ -511,3 +509,6 @@
 "Confirm before deleting" = "删除前确认";
 "Post-trip survey prompts" = "行程结束后问卷提示";
 "Open links in Chrome" = "在 Chrome 中打开链接";
+"Feedback survey" = "反馈问卷";
+"AI Concierge has reached today’s limit of 15 searches on this device. Try again tomorrow." = "AI 礼宾已达到此设备今天 15 次搜索的上限。请明天再试。";
+"Your request and public place details are sent to Claude, by Anthropic, when you tap Build my trip." = "轻点“生成我的行程”时，你的请求和地点的公开信息会发送给 Anthropic 的 Claude。";

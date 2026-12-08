@@ -57,7 +57,6 @@
 "At %@" = "A las %@";
 "Back" = "Atrás";
 "Balanced" = "Equilibrado";
-"Beta survey" = "Encuesta de la beta";
 "Booked" = "Reservado";
 "Booking reference, who's meeting you…" = "Referencia de reserva, con quién te encontrarás…";
 "Browse places" = "Explorar lugares";
@@ -75,7 +74,6 @@
 "Choose for me" = "Elegir por mí";
 "Choose where the route starts" = "Elige dónde empieza la ruta";
 "City Tourist" = "City Tourist";
-"City Tourist %@ · Beta" = "City Tourist %@ · Beta";
 "City hopper" = "Explorador de ciudades";
 "Clear" = "Borrar";
 "Clear all" = "Borrar todo";
@@ -428,7 +426,7 @@
 "Your starting location" = "Tu ubicación de partida";
 "Your times stay put and stops swap between them. One only moves later when you couldn't get there sooner." = "Los horarios se mantienen y las paradas se intercambian. Solo se retrasan si no puedes llegar antes.";
 "Your travel style" = "Tu estilo de viaje";
-"Your trip has ended. Tell us what worked and what broke. It takes about two minutes." = "Tu viaje ha terminado. Cuéntanos qué funcionó y qué falló. Solo te llevará unos dos minutos.";
+"Your trip has ended. Tell us what worked and what didn’t. It takes about two minutes." = "Tu viaje ha terminado. Cuéntanos qué funcionó y qué no. Solo te llevará unos dos minutos.";
 "Your trips couldn’t be opened" = "No se pudieron abrir tus viajes";
 "after dark" = "después del anochecer";
 "before sunrise" = "antes del amanecer";
@@ -510,3 +508,6 @@
 "Confirm before deleting" = "Confirmar antes de eliminar";
 "Post-trip survey prompts" = "Avisos de encuesta tras el viaje";
 "Open links in Chrome" = "Abrir enlaces en Chrome";
+"Feedback survey" = "Encuesta de opinión";
+"AI Concierge has reached today’s limit of 15 searches on this device. Try again tomorrow." = "El asistente con IA ha alcanzado el límite de hoy de 15 búsquedas en este dispositivo. Vuelve a intentarlo mañana.";
+"Your request and public place details are sent to Claude, by Anthropic, when you tap Build my trip." = "Tu solicitud y la información pública de los lugares se envían a Claude, de Anthropic, al tocar Crear mi viaje.";

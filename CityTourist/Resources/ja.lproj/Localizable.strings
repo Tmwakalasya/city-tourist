@@ -57,7 +57,6 @@
 "At %@" = "%@";
 "Back" = "戻る";
 "Balanced" = "バランス";
-"Beta survey" = "ベータ版アンケート";
 "Booked" = "予約済み";
 "Booking reference, who's meeting you…" = "予約番号、待ち合わせ相手など…";
 "Browse places" = "場所を見る";
@@ -75,7 +74,6 @@
 "Choose for me" = "おまかせ";
 "Choose where the route starts" = "ルートの出発地を選択";
 "City Tourist" = "City Tourist";
-"City Tourist %@ · Beta" = "City Tourist %@ · ベータ";
 "City hopper" = "街めぐり好き";
 "Clear" = "消去";
 "Clear all" = "すべて消去";
@@ -428,7 +426,7 @@
 "Your starting location" = "あなたの出発地";
 "Your times stay put and stops swap between them. One only moves later when you couldn't get there sooner." = "時刻はそのままで、立ち寄り先どうしが入れ替わります。早く着けないときだけ、後ろにずれます。";
 "Your travel style" = "あなたの旅のスタイル";
-"Your trip has ended. Tell us what worked and what broke. It takes about two minutes." = "旅行が終わりました。うまくいったこと、困ったことを教えてください。2分ほどで終わります。";
+"Your trip has ended. Tell us what worked and what didn’t. It takes about two minutes." = "旅行が終わりました。よかったこと、いまひとつだったことを教えてください。2分ほどで終わります。";
 "Your trips couldn’t be opened" = "旅行を開けませんでした";
 "after dark" = "日没後";
 "before sunrise" = "日の出前";
@@ -511,3 +509,6 @@
 "Confirm before deleting" = "削除前に確認";
 "Post-trip survey prompts" = "旅行後のアンケート表示";
 "Open links in Chrome" = "リンクをChromeで開く";
+"Feedback survey" = "フィードバックアンケート";
+"AI Concierge has reached today’s limit of 15 searches on this device. Try again tomorrow." = "AIコンシェルジュは、このデバイスでの本日の上限（15回の検索）に達しました。明日もう一度お試しください。";
+"Your request and public place details are sent to Claude, by Anthropic, when you tap Build my trip." = "「旅行を作成」をタップすると、リクエストと場所の公開情報がAnthropicのClaudeに送信されます。";
