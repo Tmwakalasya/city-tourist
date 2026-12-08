@@ -57,7 +57,6 @@
 "At %@" = "Às %@";
 "Back" = "Voltar";
 "Balanced" = "Equilibrado";
-"Beta survey" = "Questionário beta";
 "Booked" = "Reservado";
 "Booking reference, who's meeting you…" = "Referência da reserva, quem vai ter consigo…";
 "Browse places" = "Explorar locais";
@@ -75,7 +74,6 @@
 "Choose for me" = "Escolher por mim";
 "Choose where the route starts" = "Escolha onde começa o percurso";
 "City Tourist" = "City Tourist";
-"City Tourist %@ · Beta" = "City Tourist %@ · Beta";
 "City hopper" = "Explorador de cidades";
 "Clear" = "Limpar";
 "Clear all" = "Limpar tudo";
@@ -428,7 +426,7 @@
 "Your starting location" = "O seu ponto de partida";
 "Your times stay put and stops swap between them. One only moves later when you couldn't get there sooner." = "As suas horas ficam onde estão e as paragens trocam entre si. Uma só passa para mais tarde quando não conseguiria lá chegar antes.";
 "Your travel style" = "O seu estilo de viagem";
-"Your trip has ended. Tell us what worked and what broke. It takes about two minutes." = "A sua viagem terminou. Diga-nos o que funcionou e o que falhou. Demora cerca de dois minutos.";
+"Your trip has ended. Tell us what worked and what didn’t. It takes about two minutes." = "A sua viagem terminou. Diga-nos o que funcionou e o que não funcionou. Demora cerca de dois minutos.";
 "Your trips couldn’t be opened" = "Não foi possível abrir as suas viagens";
 "after dark" = "depois de escurecer";
 "before sunrise" = "antes do nascer do sol";
@@ -511,3 +509,6 @@
 "Confirm before deleting" = "Confirmar antes de eliminar";
 "Post-trip survey prompts" = "Avisos de questionário pós-viagem";
 "Open links in Chrome" = "Abrir links no Chrome";
+"Feedback survey" = "Questionário de opinião";
+"AI Concierge has reached today’s limit of 15 searches on this device. Try again tomorrow." = "O concierge de IA atingiu o limite de hoje de 15 pesquisas neste dispositivo. Tente novamente amanhã.";
+"Your request and public place details are sent to Claude, by Anthropic, when you tap Build my trip." = "O seu pedido e os detalhes públicos dos locais são enviados ao Claude, da Anthropic, quando toca em Criar a minha viagem.";

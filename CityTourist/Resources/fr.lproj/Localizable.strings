@@ -57,7 +57,6 @@
 "At %@" = "À %@";
 "Back" = "Retour";
 "Balanced" = "Équilibré";
-"Beta survey" = "Questionnaire bêta";
 "Booked" = "Réservé";
 "Booking reference, who's meeting you…" = "Référence de réservation, qui vous retrouve…";
 "Browse places" = "Parcourir les lieux";
@@ -75,7 +74,6 @@
 "Choose for me" = "Choisir pour moi";
 "Choose where the route starts" = "Choisissez le point de départ de l’itinéraire";
 "City Tourist" = "City Tourist";
-"City Tourist %@ · Beta" = "City Tourist %@ · Bêta";
 "City hopper" = "Explorateur de villes";
 "Clear" = "Effacer";
 "Clear all" = "Tout effacer";
@@ -428,7 +426,7 @@
 "Your starting location" = "Votre point de départ";
 "Your times stay put and stops swap between them. One only moves later when you couldn't get there sooner." = "Vos horaires ne bougent pas et les étapes s’échangent entre eux. Une étape n’est retardée que si vous ne pouviez pas y être plus tôt.";
 "Your travel style" = "Votre style de voyage";
-"Your trip has ended. Tell us what worked and what broke. It takes about two minutes." = "Votre voyage est terminé. Dites-nous ce qui a marché et ce qui a coincé. Cela prend environ deux minutes.";
+"Your trip has ended. Tell us what worked and what didn’t. It takes about two minutes." = "Votre voyage est terminé. Dites-nous ce qui a marché et ce qui n’a pas marché. Cela prend environ deux minutes.";
 "Your trips couldn’t be opened" = "Impossible d’ouvrir vos voyages";
 "after dark" = "après la tombée de la nuit";
 "before sunrise" = "avant le lever du soleil";
@@ -511,3 +509,6 @@
 "Confirm before deleting" = "Confirmer avant de supprimer";
 "Post-trip survey prompts" = "Sondages après le voyage";
 "Open links in Chrome" = "Ouvrir les liens dans Chrome";
+"Feedback survey" = "Questionnaire d’avis";
+"AI Concierge has reached today’s limit of 15 searches on this device. Try again tomorrow." = "Le concierge IA a atteint la limite du jour de 15 recherches sur cet appareil. Réessayez demain.";
+"Your request and public place details are sent to Claude, by Anthropic, when you tap Build my trip." = "Votre demande et les informations publiques sur les lieux sont envoyées à Claude, d’Anthropic, lorsque vous touchez Créer mon voyage.";

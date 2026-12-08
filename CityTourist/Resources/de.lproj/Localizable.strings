@@ -57,7 +57,6 @@
 "At %@" = "Um %@";
 "Back" = "Zurück";
 "Balanced" = "Ausgewogen";
-"Beta survey" = "Beta-Umfrage";
 "Booked" = "Gebucht";
 "Booking reference, who's meeting you…" = "Buchungsnummer, wer dich trifft…";
 "Browse places" = "Orte durchstöbern";
@@ -75,7 +74,6 @@
 "Choose for me" = "Für mich auswählen";
 "Choose where the route starts" = "Wähle, wo die Route beginnt";
 "City Tourist" = "City Tourist";
-"City Tourist %@ · Beta" = "City Tourist %@ · Beta";
 "City hopper" = "Städteentdecker";
 "Clear" = "Löschen";
 "Clear all" = "Alle löschen";
@@ -428,7 +426,7 @@
 "Your starting location" = "Dein Startpunkt";
 "Your times stay put and stops swap between them. One only moves later when you couldn't get there sooner." = "Deine Zeiten bleiben stehen, und die Stopps tauschen die Plätze. Ein Stopp rückt nur dann nach hinten, wenn du nicht früher dort sein könntest.";
 "Your travel style" = "Dein Reisestil";
-"Your trip has ended. Tell us what worked and what broke. It takes about two minutes." = "Deine Reise ist vorbei. Sag uns, was funktioniert hat und was nicht. Es dauert etwa zwei Minuten.";
+"Your trip has ended. Tell us what worked and what didn’t. It takes about two minutes." = "Deine Reise ist vorbei. Sag uns, was funktioniert hat und was nicht. Es dauert etwa zwei Minuten.";
 "Your trips couldn’t be opened" = "Deine Reisen konnten nicht geöffnet werden";
 "after dark" = "nach Einbruch der Dunkelheit";
 "before sunrise" = "vor Sonnenaufgang";
@@ -511,3 +509,6 @@
 "Confirm before deleting" = "Vor dem Löschen bestätigen";
 "Post-trip survey prompts" = "Umfrageerinnerungen nach Reisen";
 "Open links in Chrome" = "Links in Chrome öffnen";
+"Feedback survey" = "Feedback-Umfrage";
+"AI Concierge has reached today’s limit of 15 searches on this device. Try again tomorrow." = "Der KI-Concierge hat das heutige Limit von 15 Suchen auf diesem Gerät erreicht. Versuch es morgen wieder.";
+"Your request and public place details are sent to Claude, by Anthropic, when you tap Build my trip." = "Deine Anfrage und öffentliche Ortsdetails werden an Claude von Anthropic gesendet, wenn du auf Meine Reise erstellen tippst.";

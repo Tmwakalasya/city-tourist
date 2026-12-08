@@ -57,7 +57,6 @@
 "At %@" = "At %@";
 "Back" = "Back";
 "Balanced" = "Balanced";
-"Beta survey" = "Beta survey";
 "Booked" = "Booked";
 "Booking reference, who's meeting you…" = "Booking reference, who's meeting you…";
 "Browse places" = "Browse places";
@@ -75,7 +74,6 @@
 "Choose for me" = "Choose for me";
 "Choose where the route starts" = "Choose where the route starts";
 "City Tourist" = "City Tourist";
-"City Tourist %@ · Beta" = "City Tourist %@ · Beta";
 "City hopper" = "City hopper";
 "Clear" = "Clear";
 "Clear all" = "Clear all";
@@ -428,7 +426,7 @@
 "Your starting location" = "Your starting location";
 "Your times stay put and stops swap between them. One only moves later when you couldn't get there sooner." = "Your times stay put and stops swap between them. One only moves later when you couldn't get there sooner.";
 "Your travel style" = "Your travel style";
-"Your trip has ended. Tell us what worked and what broke. It takes about two minutes." = "Your trip has ended. Tell us what worked and what broke. It takes about two minutes.";
+"Your trip has ended. Tell us what worked and what didn’t. It takes about two minutes." = "Your trip has ended. Tell us what worked and what didn’t. It takes about two minutes.";
 "Your trips couldn’t be opened" = "Your trips couldn’t be opened";
 "after dark" = "after dark";
 "before sunrise" = "before sunrise";
@@ -510,3 +508,6 @@
 "Confirm before deleting" = "Confirm before deleting";
 "Post-trip survey prompts" = "Post-trip survey prompts";
 "Open links in Chrome" = "Open links in Chrome";
+"Feedback survey" = "Feedback survey";
+"AI Concierge has reached today’s limit of 15 searches on this device. Try again tomorrow." = "AI Concierge has reached today’s limit of 15 searches on this device. Try again tomorrow.";
+"Your request and public place details are sent to Claude, by Anthropic, when you tap Build my trip." = "Your request and public place details are sent to Claude, by Anthropic, when you tap Build my trip.";

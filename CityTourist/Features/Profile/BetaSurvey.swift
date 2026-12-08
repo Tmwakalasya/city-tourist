@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// The beta survey on the launch site. Its link carries the build and,
+/// The feedback survey on the launch site. Its link carries the build and,
 /// after a trip, the city, so each answer says what it's about.
 enum BetaSurvey {
     static let base = URL(string: "https://citytourist.pages.dev/feedback")!
@@ -60,7 +60,7 @@ struct SurveyCard: View {
                     Text("How did it hold up in \(city)?")
                         .font(.system(size: 16, weight: .semibold))
                         .foregroundStyle(Palette.ink)
-                    Text("Your trip has ended. Tell us what worked and what broke. It takes about two minutes.")
+                    Text("Your trip has ended. Tell us what worked and what didn’t. It takes about two minutes.")
                         .font(.system(size: 14))
                         .foregroundStyle(Palette.inkMuted)
                         .fixedSize(horizontal: false, vertical: true)
@@ -70,7 +70,9 @@ struct SurveyCard: View {
                 Link(destination: BetaSurvey.url(trip: trip)) {
                     Text("Take the survey")
                         .font(.system(size: 14, weight: .semibold))
-                        .foregroundStyle(.white)
+                        // Ink flips to near-white in dark mode, so the text
+                        // flips with it, as on the undo bar and Map button.
+                        .foregroundStyle(Palette.canvas)
                         .padding(.horizontal, 16)
                         .frame(height: 44)
                         .background(Palette.ink, in: RoundedRectangle(cornerRadius: 10, style: .continuous))

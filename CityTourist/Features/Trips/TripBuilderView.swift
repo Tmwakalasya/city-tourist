@@ -159,6 +159,12 @@ struct TripBuilderView: View {
                 Text("The first \(TripDraftService.maxDays) days get planned. The rest stay open for you to fill.")
                     .captionStyle()
             }
+            // Says who gets the request before it goes, as the concierge does
+            // (App Review 5.1.2(i): name third-party AI before sharing with it).
+            Text("Your request and public place details are sent to Claude, by Anthropic, when you tap Build my trip.")
+                .captionStyle()
+                .fixedSize(horizontal: false, vertical: true)
+                .accessibilityIdentifier("tripBuilderDisclosure")
         }
     }
 
